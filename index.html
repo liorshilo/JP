@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="[Brand Name] – [Tagline]. Institutional-grade, AI-ready wealth & asset management." />
+  <title>[Brand Name] – [Tagline]</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    // Tailwind config extension (optional minimal)
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: '#0B1220',
+            charcoal: '#111827',
+            accent: '#0d5b4c',
+          },
+          backgroundImage: {
+            'gradient-card': 'linear-gradient(135deg,#0B1220 0%,#1e293b 60%,#0d5b4c 100%)',
+            'gradient-soft': 'linear-gradient(135deg,#f8fafc 0%,#eef2f7 100%)',
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body { font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Fira Sans", "Droid Sans", "Helvetica Neue", Arial, sans-serif; }
+  </style>
+</head>
+<body class="text-charcoal antialiased bg-white">
+  <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 bg-navy text-white px-3 py-2 rounded-md">Skip to content</a>
+  <!-- 1) GLOBAL NAVBAR (STICKY) -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-slate-100" aria-label="Global navigation">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="flex h-16 items-center justify-between">
+        <!-- Logo -->
+        <div class="flex items-center gap-2 font-semibold text-lg text-navy" aria-label="[Brand Name] logo">[Brand Logo]</div>
+        <!-- Desktop Nav -->
+        <nav class="hidden lg:flex" aria-label="Primary">
+          <ul class="flex items-center gap-8 text-sm font-medium">
+            <li><a href="#about" class="hover:text-navy transition-colors">About</a></li>
+            <li><a href="#strategies" class="hover:text-navy transition-colors">Strategies</a></li>
+            <li><a href="#research" class="hover:text-navy transition-colors">Research</a></li>
+            <li><a href="#insights" class="hover:text-navy transition-colors">Insights</a></li>
+            <li><a href="#contact" class="hover:text-navy transition-colors">Contact</a></li>
+          </ul>
+        </nav>
+        <!-- CTAs -->
+        <div class="hidden lg:flex items-center gap-3">
+          <a href="#talk" class="inline-flex items-center rounded-md bg-navy text-white text-sm font-semibold px-4 py-2 shadow-sm hover:bg-charcoal transition-colors">Talk to our team</a>
+          <a href="#login" class="inline-flex items-center rounded-md border border-slate-300 text-sm font-medium px-4 py-2 hover:border-navy hover:text-navy transition-colors">Investor Login</a>
+        </div>
+        <!-- Mobile menu button -->
+        <button id="menuButton" aria-controls="mobileMenu" aria-expanded="false" class="lg:hidden inline-flex items-center justify-center rounded-md p-2 text-slate-600 hover:text-navy hover:bg-slate-100 focus:outline-none focus:ring-2 focus:ring-navy" type="button">
+          <span class="sr-only">Open main menu</span>
+          <svg class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+      </div>
+    </div>
+    <!-- Mobile Menu -->
+    <div id="mobileMenu" class="lg:hidden hidden border-t border-slate-100" aria-label="Mobile navigation">
+      <div class="px-4 pt-4 pb-6 space-y-4">
+        <nav>
+          <ul class="flex flex-col gap-4 text-sm font-medium">
+            <li><a href="#about" class="block hover:text-navy">About</a></li>
+            <li><a href="#strategies" class="block hover:text-navy">Strategies</a></li>
+            <li><a href="#research" class="block hover:text-navy">Research</a></li>
+            <li><a href="#insights" class="block hover:text-navy">Insights</a></li>
+            <li><a href="#contact" class="block hover:text-navy">Contact</a></li>
+          </ul>
+        </nav>
+        <div class="flex flex-col gap-3 pt-4">
+          <a href="#talk" class="inline-flex justify-center rounded-md bg-navy text-white text-sm font-semibold px-4 py-2 shadow-sm hover:bg-charcoal transition-colors">Talk to our team</a>
+          <a href="#login" class="inline-flex justify-center rounded-md border border-slate-300 text-sm font-medium px-4 py-2 hover:border-navy hover:text-navy transition-colors">Investor Login</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="">
+    <!-- 2) HERO SECTION -->
+    <section class="relative pt-20 pb-24" aria-labelledby="hero-heading">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 grid gap-12 lg:grid-cols-2 items-start">
+        <div>
+          <p class="text-xs uppercase tracking-wide font-semibold text-accent mb-4">AI-Ready Wealth & Asset Management</p>
+          <h1 id="hero-heading" class="text-4xl sm:text-5xl font-bold text-navy leading-tight mb-6">[Brand Name] – A new standard in digital finance.</h1>
+          <p class="text-lg leading-relaxed text-slate-700 max-w-xl mb-8">We build institutional-grade portfolios and modern, AI-ready digital infrastructure designed for clarity, governance, and long-term resilience in evolving markets.</p>
+          <div class="flex flex-col sm:flex-row gap-4">
+            <a href="#call" class="inline-flex items-center justify-center rounded-md bg-navy text-white font-semibold px-6 py-3 text-sm shadow-sm hover:bg-charcoal transition-colors">Schedule a strategy call</a>
+            <a href="#approach" class="inline-flex items-center justify-center rounded-md border border-slate-300 text-sm font-medium px-6 py-3 hover:border-navy hover:text-navy transition-colors">View investment approach</a>
+          </div>
+        </div>
+        <div>
+          <div class="rounded-2xl border border-slate-200 p-6 shadow-sm bg-white">
+            <h2 class="text-sm font-semibold text-slate-600 tracking-wide uppercase mb-4">Portfolio Snapshot</h2>
+            <div class="rounded-xl h-40 mb-6 relative overflow-hidden bg-gradient-card">
+              <div class="absolute inset-0 flex items-center justify-center">
+                <span class="text-white/70 text-xs tracking-wider">Chart Placeholder</span>
+              </div>
+            </div>
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 text-center">
+              <div class="flex flex-col gap-1">
+                <span class="text-xs uppercase tracking-wide text-slate-500">AUM</span>
+                <span class="font-semibold text-navy">$[Value]B</span>
+              </div>
+              <div class="flex flex-col gap-1">
+                <span class="text-xs uppercase tracking-wide text-slate-500">Client retention</span>
+                <span class="font-semibold text-navy">[Value]%</span>
+              </div>
+              <div class="flex flex-col gap-1">
+                <span class="text-xs uppercase tracking-wide text-slate-500">Years track record</span>
+                <span class="font-semibold text-navy">[Value]+</span>
+              </div>
+              <div class="flex flex-col gap-1">
+                <span class="text-xs uppercase tracking-wide text-slate-500">Strategies</span>
+                <span class="font-semibold text-navy">[Value]</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3) TRUST / BADGES STRIP -->
+    <section class="py-12 bg-slate-50 border-y border-slate-100" aria-label="Trust badges">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <p class="text-center text-sm font-medium text-slate-600 mb-6">Trusted by family offices, high-net-worth individuals, and institutional investors.</p>
+        <div class="flex flex-wrap justify-center gap-8 text-xs uppercase tracking-wide text-slate-400">
+          <span class="opacity-70">Family Offices</span>
+          <span class="opacity-70">Wealth Managers</span>
+          <span class="opacity-70">Foundations</span>
+          <span class="opacity-70">Advisors</span>
+          <span class="opacity-70">Institutions</span>
+          <span class="opacity-70">Endowments</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4) VALUE PILLARS -->
+    <section id="about" class="py-20" aria-labelledby="pillars-heading">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="max-w-3xl mb-12">
+          <h2 id="pillars-heading" class="text-3xl font-bold text-navy mb-4">What sets [Brand Name] apart</h2>
+          <p class="text-lg text-slate-700">We unite disciplined portfolio construction with forward-looking technology and governance designed for clarity and resilience.</p>
+        </div>
+        <div class="grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
+          <div class="group rounded-2xl border border-slate-200 bg-white p-6 shadow-sm hover:shadow-md transition-shadow">
+            <div class="w-10 h-10 mb-4 rounded-lg bg-gradient-soft flex items-center justify-center text-navy font-semibold text-sm">Icon</div>
+            <h3 class="font-semibold text-navy mb-2 text-sm">Institutional-grade portfolio construction</h3>
+            <p class="text-sm leading-relaxed text-slate-600">Rigorous diversification, disciplined risk budgeting, and adaptive allocation aligned to long-term objectives.</p>
+          </div>
+          <div class="group rounded-2xl border border-slate-200 bg-white p-6 shadow-sm hover:shadow-md transition-shadow">
+            <div class="w-10 h-10 mb-4 rounded-lg bg-gradient-soft flex items-center justify-center text-navy font-semibold text-sm">Icon</div>
+            <h3 class="font-semibold text-navy mb-2 text-sm">AI-enhanced risk & research engine</h3>
+            <p class="text-sm leading-relaxed text-slate-600">Structured analytics surface early signals, scenario stressors, and granular factor insights for better decisions.</p>
+          </div>
+          <div class="group rounded-2xl border border-slate-200 bg-white p-6 shadow-sm hover:shadow-md transition-shadow">
+            <div class="w-10 h-10 mb-4 rounded-lg bg-gradient-soft flex items-center justify-center text-navy font-semibold text-sm">Icon</div>
+            <h3 class="font-semibold text-navy mb-2 text-sm">Transparent, client-first governance</h3>
+            <p class="text-sm leading-relaxed text-slate-600">Clear reporting, documented processes, and alignment frameworks supporting oversight and accountability.</p>
+          </div>
+          <div class="group rounded-2xl border border-slate-200 bg-white p-6 shadow-sm hover:shadow-md transition-shadow">
+            <div class="w-10 h-10 mb-4 rounded-lg bg-gradient-soft flex items-center justify-center text-navy font-semibold text-sm">Icon</div>
+            <h3 class="font-semibold text-navy mb-2 text-sm">Secure, future-proof digital infrastructure</h3>
+            <p class="text-sm leading-relaxed text-slate-600">API-driven architecture, modular data layers, and resilient integrations enabling continuous modernization.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5) FEATURED STRATEGIES -->
+    <section id="strategies" class="py-20 border-t border-slate-100" aria-labelledby="strategies-heading">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 grid gap-16 lg:grid-cols-2">
+        <div>
+          <h2 id="strategies-heading" class="text-3xl font-bold text-navy mb-6">Strategies built for tomorrow’s markets</h2>
+          <p class="text-lg text-slate-700 mb-6">A disciplined range of allocations designed for compounding, resilience, and optionality across cycles.</p>
+          <ul class="space-y-3 text-sm text-slate-600 list-disc pl-5">
+            <li>Core Equity</li>
+            <li>Income & Stability</li>
+            <li>Alternatives & Private Markets</li>
+            <li>Global Multi-Asset</li>
+            <li>Thematic & Innovation</li>
+          </ul>
+        </div>
+        <div class="space-y-6">
+          <article class="rounded-2xl border border-slate-200 p-6 bg-white shadow-sm">
+            <div class="flex items-center justify-between mb-2">
+              <h3 class="font-semibold text-navy text-sm">Core Equity Allocation</h3>
+              <span class="text-xs px-2 py-1 rounded-full bg-slate-100 text-slate-600">Moderate risk</span>
+            </div>
+            <ul class="text-sm text-slate-600 space-y-1 list-disc pl-5">
+              <li>For long-horizon capital growth</li>
+              <li>Tax-aware optimization</li>
+              <li>Factor & sector balance</li>
+            </ul>
+          </article>
+          <article class="rounded-2xl border border-slate-200 p-6 bg-white shadow-sm">
+            <div class="flex items-center justify-between mb-2">
+              <h3 class="font-semibold text-navy text-sm">Income & Stability</h3>
+              <span class="text-xs px-2 py-1 rounded-full bg-slate-100 text-slate-600">Low–Moderate risk</span>
+            </div>
+            <ul class="text-sm text-slate-600 space-y-1 list-disc pl-5">
+              <li>For distribution-focused portfolios</li>
+              <li>Multi-source yield layering</li>
+              <li>Capital preservation bias</li>
+            </ul>
+          </article>
+          <article class="rounded-2xl border border-slate-200 p-6 bg-white shadow-sm">
+            <div class="flex items-center justify-between mb-2">
+              <h3 class="font-semibold text-navy text-sm">Alternatives & Private Markets</h3>
+              <span class="text-xs px-2 py-1 rounded-full bg-slate-100 text-slate-600">Higher risk</span>
+            </div>
+            <ul class="text-sm text-slate-600 space-y-1 list-disc pl-5">
+              <li>For diversification and non-linearity</li>
+              <li>Access to private strategies</li>
+              <li>Inflation & regime hedging</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6) AI-READY DIGITAL EXPERIENCE -->
+    <section class="py-20 bg-gradient-soft" aria-labelledby="ai-heading">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="max-w-3xl mb-12">
+          <h2 id="ai-heading" class="text-3xl font-bold text-navy mb-4">Your wealth, ready for the age of AI.</h2>
+          <p class="text-lg text-slate-700">A structured, secure digital layer engineered for both human clarity and machine readability.</p>
+        </div>
+        <div class="grid gap-12 lg:grid-cols-3">
+          <div class="space-y-4">
+            <h3 class="font-semibold text-navy text-sm">Capabilities</h3>
+            <ul class="space-y-2 text-sm text-slate-600 list-disc pl-5">
+              <li>Structured content and data for AI assistants and search.</li>
+              <li>Secure, API-driven reporting for advisors and clients.</li>
+              <li>Clean information architecture designed for machine readability.</li>
+            </ul>
+          </div>
+          <div class="space-y-4">
+            <h3 class="font-semibold text-navy text-sm">Modernization steps</h3>
+            <ol class="space-y-2 text-sm text-slate-600 list-decimal pl-5">
+              <li>Audit & blueprint existing data architecture</li>
+              <li>Implement modular API / reporting layer</li>
+              <li>Normalize content taxonomy & tagging</li>
+              <li>Governance & versioned change control</li>
+              <li>Continuous enrichment & feed optimization</li>
+            </ol>
+          </div>
+          <div class="space-y-4">
+            <h3 class="font-semibold text-navy text-sm">Outcome</h3>
+            <p class="text-sm leading-relaxed text-slate-600">Clients and advisors gain unified, query-ready intelligence. Future integrations—AI copilots, portals, advanced analytics—connect seamlessly without costly retrofits.</p>
+            <p class="text-xs text-slate-500">Designed to integrate seamlessly with future AI tools, client portals, and reporting systems.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7) INSIGHTS / RESEARCH PREVIEW -->
+    <section id="insights" class="py-20" aria-labelledby="insights-heading">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="flex items-end justify-between mb-10 flex-wrap gap-6">
+          <div>
+            <h2 id="insights-heading" class="text-3xl font-bold text-navy mb-4">Latest insights from our research team</h2>
+            <p class="text-lg text-slate-700 max-w-2xl">Brief intelligence snapshots—structured for clarity and long-horizon perspective.</p>
+          </div>
+          <a href="#research" class="text-sm font-medium text-navy hover:underline">View all research →</a>
+        </div>
+        <div class="grid gap-8 md:grid-cols-3">
+          <article class="group rounded-2xl border border-slate-200 bg-white p-6 shadow-sm hover:shadow-md transition-shadow" aria-labelledby="article-1-title">
+            <span class="text-xs uppercase tracking-wide text-accent font-semibold">Macro</span>
+            <h3 id="article-1-title" class="mt-3 font-semibold text-navy text-sm group-hover:underline">Early-cycle indicators and liquidity regimes</h3>
+            <p class="mt-2 text-sm text-slate-600 leading-relaxed">How structural liquidity shifts frame dispersion and factor rotation in transitioning market environments.</p>
+            <a href="#read" class="mt-3 inline-flex text-xs font-medium text-navy hover:underline">Read insight →</a>
+          </article>
+          <article class="group rounded-2xl border border-slate-200 bg-white p-6 shadow-sm hover:shadow-md transition-shadow" aria-labelledby="article-2-title">
+            <span class="text-xs uppercase tracking-wide text-accent font-semibold">Risk</span>
+            <h3 id="article-2-title" class="mt-3 font-semibold text-navy text-sm group-hover:underline">Stress-testing multi-asset resilience</h3>
+            <p class="mt-2 text-sm text-slate-600 leading-relaxed">Scenario matrices and adaptive hedging frameworks for forward volatility regimes.</p>
+            <a href="#read" class="mt-3 inline-flex text-xs font-medium text-navy hover:underline">Read insight →</a>
+          </article>
+          <article class="group rounded-2xl border border-slate-200 bg-white p-6 shadow-sm hover:shadow-md transition-shadow" aria-labelledby="article-3-title">
+            <span class="text-xs uppercase tracking-wide text-accent font-semibold">Innovation</span>
+            <h3 id="article-3-title" class="mt-3 font-semibold text-navy text-sm group-hover:underline">Data structuring for AI-ready reporting</h3>
+            <p class="mt-2 text-sm text-slate-600 leading-relaxed">Architectures enabling low-friction integration with analytical, advisory, and client engagement layers.</p>
+            <a href="#read" class="mt-3 inline-flex text-xs font-medium text-navy hover:underline">Read insight →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8) CREDIBILITY / QUOTE BLOCK -->
+    <section class="py-20 border-t border-slate-100" aria-labelledby="testimonial-heading">
+      <div class="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8 text-center">
+        <h2 id="testimonial-heading" class="sr-only">Credibility statement</h2>
+        <div class="mx-auto max-w-3xl">
+          <div class="mb-8 w-12 h-1 mx-auto rounded-full bg-gradient-card opacity-70"></div>
+          <blockquote class="text-xl sm:text-2xl font-medium text-navy leading-relaxed">“[Placeholder testimonial] The discipline of institutional portfolio construction must now converge with data architecture excellence. We focus on both—so capital and information compound together.”</blockquote>
+          <p class="mt-6 text-sm font-semibold text-slate-600">[Name], Chief Investment Officer</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9) PRIMARY CTA STRIP -->
+    <section class="py-16 bg-navy text-white" aria-labelledby="primary-cta-heading">
+      <div class="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8 text-center">
+        <h2 id="primary-cta-heading" class="text-2xl font-bold mb-6">Ready to modernize your wealth strategy and digital presence?</h2>
+        <div class="flex flex-col sm:flex-row gap-4 justify-center">
+          <a href="#book" class="inline-flex items-center justify-center rounded-md bg-white text-navy font-semibold px-8 py-3 text-sm shadow-sm hover:bg-slate-200 transition-colors">Book an introductory call</a>
+          <a href="#download" class="inline-flex items-center justify-center rounded-md border border-white/40 text-white font-medium px-8 py-3 text-sm hover:bg-white/10 transition-colors">Download our firm overview (PDF)</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10) FOOTER -->
+    <footer class="bg-white border-t border-slate-200" aria-labelledby="footer-heading">
+      <h2 id="footer-heading" class="sr-only">Footer</h2>
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-16 grid gap-12 md:grid-cols-3">
+        <div class="space-y-4">
+          <h3 class="font-semibold text-navy text-sm">[Brand Name]</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">[Tagline]. Institutional-grade strategies, transparent governance, and AI-ready infrastructure—built for long-horizon capital.</p>
+        </div>
+        <div class="space-y-4">
+          <h3 class="font-semibold text-navy text-sm">Navigate</h3>
+          <ul class="space-y-2 text-sm text-slate-600">
+            <li><a href="#about" class="hover:text-navy">About</a></li>
+            <li><a href="#strategies" class="hover:text-navy">Strategies</a></li>
+            <li><a href="#research" class="hover:text-navy">Research</a></li>
+            <li><a href="#insights" class="hover:text-navy">Insights</a></li>
+            <li><a href="#contact" class="hover:text-navy">Contact</a></li>
+          </ul>
+        </div>
+        <div class="space-y-4">
+          <h3 class="font-semibold text-navy text-sm">Compliance & Legal</h3>
+            <ul class="space-y-2 text-sm text-slate-600">
+              <li><a href="#regulatory" class="hover:text-navy">Regulatory information</a></li>
+              <li><a href="#privacy" class="hover:text-navy">Privacy policy</a></li>
+              <li><a href="#terms" class="hover:text-navy">Terms & conditions</a></li>
+              <li><a href="#disclosures" class="hover:text-navy">Disclosures</a></li>
+            </ul>
+        </div>
+      </div>
+      <div class="border-t border-slate-200 py-6">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 text-xs text-slate-500 flex flex-col sm:flex-row gap-2 sm:justify-between">
+          <p>© [Year] [Brand Name]. All rights reserved.</p>
+          <p>Investment involves risk. This is not an offer to buy or sell securities.</p>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <script>
+    (function(){
+      const btn = document.getElementById('menuButton');
+      const menu = document.getElementById('mobileMenu');
+      btn.addEventListener('click', () => {
+        const expanded = btn.getAttribute('aria-expanded') === 'true';
+        btn.setAttribute('aria-expanded', String(!expanded));
+        menu.classList.toggle('hidden');
+      });
+    })();
+  </script>
+</body>
+</html>

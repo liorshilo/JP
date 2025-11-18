@@ -1,0 +1,18 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    
+    {
+      "name": "Open site with Edge DevTools",
+      "type": "msedge",
+      "request": "launch",
+      "url": "http://localhost:5174/",
+      "webRoot": "${workspaceFolder}",
+      "preLaunchTask": "serve:static",
+      "runtimeArgs": [
+        "--auto-open-devtools-for-tabs"
+      ],
+      "userDataDir": false
+    }
+  ]
+}
