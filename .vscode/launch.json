@@ -1,18 +1,21 @@
 {
   "version": "0.2.0",
   "configurations": [
-    
     {
-      "name": "Open site with Edge DevTools",
+      "name": "Open with Edge DevTools",
+      "type": "msedge",
+      "request": "launch",
+      "url": "http://localhost:5174/",
+      "webRoot": "${workspaceFolder}"
+    },
+    {
+      "name": "Open React site with Edge Tools",
       "type": "msedge",
       "request": "launch",
       "url": "http://localhost:5174/",
       "webRoot": "${workspaceFolder}",
-      "preLaunchTask": "serve:static",
-      "runtimeArgs": [
-        "--auto-open-devtools-for-tabs"
-      ],
-      "userDataDir": false
+      "preLaunchTask": "Run Dev Server"
     }
   ]
 }
+

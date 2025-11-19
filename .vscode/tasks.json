@@ -15,10 +15,14 @@
 			"group": "build"
 		},
 		{
-			"type": "Live Preview",
-			"workspacePath": "/Users/lior/Desktop/VS Code/Projects/JP/JP",
+			"label": "Run Dev Server",
+			"type": "shell",
+			"command": "npm",
+			"args": ["run", "dev"],
+			"options": {"cwd": "${workspaceFolder}"},
+			"isBackground": true,
 			"problemMatcher": [],
-			"label": "Live Preview: Run Server"
+			"group": "build"
 		}
 	]
 }

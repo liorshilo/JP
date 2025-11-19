@@ -1,0 +1,33 @@
+{
+  "name": "jp",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "echo \"(no tests yet)\""
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/liorshilo/JP.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/liorshilo/JP/issues"
+  },
+  "homepage": "https://github.com/liorshilo/JP#readme",
+  "description": "",
+  "dependencies": {
+    "@vitejs/plugin-react": "^5.1.1",
+    "autoprefixer": "^10.4.22",
+    "postcss": "^8.5.6",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+  "tailwindcss": "^3.4.10",
+    "vite": "^7.2.2"
+  }
+}
